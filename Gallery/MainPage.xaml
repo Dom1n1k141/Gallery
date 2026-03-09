@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gallery.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30" HorizontalOptions="Center">
+
+            <Label Text="Bizzare gallery" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" />
+
+            <VerticalStackLayout>
+                <Label Text="Sticky fingers!!!!" HorizontalOptions="Center"/>
+                <Image x:Name="ImgFade" Source="slika1.png" HeightRequest="150" WidthRequest="150">
+                    <Image.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnFadeTapped" />
+                    </Image.GestureRecognizers>
+                </Image>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout>
+                <Label Text="Tusk!!Act 4!" HorizontalOptions="Center"/>
+                <Image x:Name="ImgRotate" Source="slika2.png" HeightRequest="150" WidthRequest="150">
+                    <Image.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRotateTapped" />
+                    </Image.GestureRecognizers>
+                </Image>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout>
+                <Label Text="Goo Goo Dolls!!!" HorizontalOptions="Center"/>
+                <Image x:Name="ImgScale" Source="slika3.png" HeightRequest="150" WidthRequest="150">
+                    <Image.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnScaleTapped" />
+                    </Image.GestureRecognizers>
+                </Image>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout>
+                <Label Text="ZA WARUDO!!!!!" HorizontalOptions="Center"/>
+                <Image x:Name="ImgTranslate" Source="slika4.png" HeightRequest="150" WidthRequest="150">
+                    <Image.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTranslateTapped" />
+                    </Image.GestureRecognizers>
+                </Image>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout>
+                <Label Text="MUDA MUDA MUDA MUDA!!!" HorizontalOptions="Center"/>
+                <Image x:Name="ImgCombo" Source="slika5.png" HeightRequest="150" WidthRequest="150">
+                    <Image.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnComboTapped" />
+                    </Image.GestureRecognizers>
+                </Image>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
